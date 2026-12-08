@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Advising</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=OpenSans">
+        <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+        <style>
+         body,h1,h2,h3,h4,h5 {font-family: "OpenSans", sans-serif}
+        </style>
+
+        <style>
+         table {
+             font-family: arial, sans-serif;
+             border-collapse: collapse;
+             width: 100%;
+         }
+         td, th {
+             border: 1px solid #d3e3e3;
+             text-align: left;
+             padding: 8px;
+         }
+         tr:nth-child(even) {
+             background-color: #eef5f5;
+         }
+         /* Title column: 42% of the table (was about 60%); long titles wrap */
+         th.title {
+             width: 42%;
+         }
+         td:nth-child(2) {
+             white-space: normal;
+             overflow-wrap: break-word;
+         }
+         /* Arctic color scheme (2026-12-07) */
+         body.arctic { background-color: #ecf6f6; color: #0f3d45; }
+         .arctic-footer { background-color: #0f3d45; }
+         .arctic-btn, .arctic-btn a { background-color: #127a80; color: #ffffff; text-decoration: none; }
+         .arctic-btn:hover { background-color: #0d5f64 !important; }
+         /* newest projects (2026-12), highlighted */
+         tr.new, tr.new:nth-child(even) {
+             background-color: #cdeeee;
+         }
+         tr.new td:first-child {
+             border-left: 6px solid #127a80;
+             font-weight: bold;
+             color: #0f3d45;
+         }
+         /* 2026-05 projects, highlighted */
+         tr.may, tr.may:nth-child(even) {
+             background-color: #dde8f7;
+         }
+         tr.may td:first-child {
+             border-left: 6px solid #3d6fb6;
+             font-weight: bold;
+             color: #1d4a85;
+         }
+        </style>
+
+    </head>
+
+    <body class="arctic">
+
+        <!-- w3-content defines a container for
+             fixed size centered content,
+             and is wrapped around the whole page content,
+             except for the footer in this example -->
+        <div class="w3-content" style="max-width:1400px">
+
+            <!-- Header -->
+            <header class="w3-container w3-center" style="padding-top:12px; padding-bottom:0">
+                <h1 style="margin:0"><b>Student Projects List</b></h1>
+                <p style="margin:0 0 4px 0"> (Updated 12/7/2026)
+                    <a href="https://nmimoto.github.io/"> &nbsp; [Home] </a></p>
+            </header>
+
+            <!-- ========== Grid ========== ------------------------->
+            <div class="w3-row">
+
+                <!-- Column 1 -->
+                <div class="w3-col l12 s12">
+
+                    <!-- C1-entry1 INFO ------------------------->
+                    <div class="w3-card-4 w3-margin w3-white">
+                        <div class="w3-container">
+                            <br><br>
+                            <table>
+                                <tr>
+                                    <th>Date</th>
+                                    <th class="title">Title</th>
+                                    <th>Name</th>
+                                    <th>Type</th>
+                                    <th>Slides</th>
+                                    <th>Video</th>
+                                </tr>
+                                <tr class="new">
+                                    <td>2026-12</td>
+                                    <td>What Makes It Happen? Statistical Methods for Causality and Causal Mediation Analysis</td>
+                                    <td><a href="https://www.linkedin.com/in/mason-yurich-a575282b1/"> Mason Yurich</a></td>
+                                    <td>MS thesis</td>
+                                    <td><a href="https://nmimoto.github.io/advising/MasonYurich-Thesis.pptx"> slides </a></td>
+                                    <td></td>
+                                </tr>
+                                <tr class="new">
+                                    <td>2026-12</td>
+                                    <td>Adaptive Combination Forecasting</td>
+                                    <td>Matt Loney</td>
+                                    <td>MS thesis</td>
+                                    <td><a href="https://nmimoto.github.io/advising/MattLoney-Thesis.pptx"> slides </a></td>
+                                    <td></td>
+                                </tr>
+                                <tr class="new">
+                                    <td>2026-12</td>
+                                    <td>Clustering Beyond the Basics: Model-Based Clustering, Hypergraph Clustering and Biclustering</td>
+                                    <td><a href="https://www.linkedin.com/in/zeynepmcetin/"> Zeynep Cetin</a></td>
+                                    <td>MS thesis</td>
+                                    <td><a href="https://nmimoto.github.io/advising/ZeynepCetin-Thesis.pptx"> slides </a></td>
+                                    <td></td>
+                                </tr>
+                                <tr class="new">
+                                    <td>2026-12</td>
+                                    <td>Random Forest Model: A Machine Learning Technique Used to Predict March Madness Outcomes</td>
+                                    <td><a href="https://www.linkedin.com/in/andrew-fridline/"> Andrew Fridline</a></td>
+                                    <td>MS project</td>
+                                    <td><a href="https://nmimoto.github.io/advising/AndrewFridline-Slides.pptx"> slides </a></td>
+                                    <td></td>
+                                </tr>
+                                <tr class="new">
+                                    <td>2026-12</td>
+                                    <td>Predicting Early Missed Payments on Consumer Loans</td>
+                                    <td><a href="https://www.linkedin.com/in/sam-strickler-769860203/"> Sam Stricler</a></td>
+                                    <td>Honors project</td>
+                                    <td><a href="https://preapproval.onrender.com/"> web app </a></td>
+                                    <td></td>
+                                </tr>
+                                <tr class="new">
+                                    <td>2026-12</td>
+                                    <td>Deepcut: Development and Execution of a Strategy-Based Economic Game</td>
+                                    <td>Grant Morrison</td>
+                                    <td>Honors project</td>
+                                    <td><a href="https://nmimoto.github.io/advising/GrantMorrison-Poster.pdf"> poster </a></td>
+                                    <td></td>
+                                </tr>
+                                <tr class="may">
+                                    <td>2026-05</td>
+                                    <td>Survival Analysis Intro</td>
+                                    <td><a href="https://www.linkedin.com/in/mason-yurich-a575282b1/"> Mason Yurich</a></td>
+                                    <td>Class Intro</td>
+                                    <td></td>
+                                    <td><a href="https://youtu.be/kaLhCKrjxLA"> 1min</a></td>
+                                </tr>
+                                <tr class="may">
+                                    <td>2026-05</td>
+                                    <td>MLR, LASSO, and Machine Learning Models for Modeling MLB Salaries</td>
+                                    <td><a href="https://www.linkedin.com/in/cassidy-allen-52a3a938b/"> Cassidy Allen</a></td>
+                                    <td>MS project </td>
+                                    <td><a href="https://nmimoto.github.io/advising/slides_CassidyAllen.pptx"> slides </a></td>
+                                    <td><a href="https://youtu.be/EvNrQgYy2yk"> 1min</a></td>
+                                </tr>
+                                <tr class="may">
+                                    <td>2026-05</td>
+                                    <td>Ocular Conditions and Headache Outcomes</td>
+                                    <td><a href="https://www.linkedin.com/in/andrea-g26/"> Andrea Gaiter</a></td>
+                                    <td>MS project </td>
+                                    <td><a href="https://nmimoto.github.io/advising/slides_AndreaGaiter.pptx"> slides </a></td>
+                                    <td><a href="https://youtu.be/G7gzvQKZofM"> 1min</a></td>
+                                </tr>
+                            </table>
+
+                            <br><br>
+
+                        </div>
+                    </div>
+
+
+                </div> <!-- END of Column 1  ------------------------->
+
+            </div> <!-- END of GRID ------------------------->
+
+        </div><!-- END w3-content -->
+
+        <!-- Footer -->
+        <footer class="w3-container arctic-footer w3-right w3-padding-32">
+            <button class="w3-button arctic-btn w3-padding-large w3-margin-bottom">
+                <a href="https://nmimoto.github.io/">Home</a></button>
+            <button class="w3-button arctic-btn w3-padding-large w3-margin-bottom">
+                <a href="https://github.com/nmimoto/nmimoto.github.io/tree/master/">Git</a></button>
+        </footer>
+
+        <!-- W3css Accordion ---------------------------->
+        <script>
+         function myFunction(id) {
+             var x = document.getElementById(id);
+             if (x.className.indexOf("w3-show") == -1) {
+                 x.className += " w3-show";
+             } else {
+                 x.className = x.className.replace(" w3-show", "");
+             }
+         }
+        </script>
+        <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    </body>
+</html>
